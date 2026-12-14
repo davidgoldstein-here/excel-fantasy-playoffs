@@ -100,7 +100,7 @@ footer{font-size:12px;color:var(--mute);text-align:center;padding:10px 16px 30px
     <div id="list"></div>
   </section>
   <section id="whatif" class="hide">
-    <p class="note">Pick a winner for any week 14 game. Tap again to clear. Ties at the same record go to total points for the season, so odds can still move after you pick all six.</p>
+    <p class="note">Pick a winner for any week 14 game that isn't final yet. Tap again to clear. Ties at the same record go to total points for the season, so odds can still move after you pick all six.</p>
     <div class="card games" id="games"></div>
     <div class="btns"><button class="btn ghost" id="reset">Clear picks</button><button class="btn" id="fav">Pick ESPN favorites</button></div>
     <div class="sect">Final standings with your picks</div>
@@ -110,9 +110,10 @@ footer{font-size:12px;color:var(--mute);text-align:center;padding:10px 16px 30px
 </main>
 <footer id="foot"></footer>
 <script>
-const D = {"leagueId":654319456,"week":14,"playoffTeams":6,"byes":2,"updated":"Fri Dec 11, 8:05 AM","teams":[{"id":1,"name":"The Other Justin","short":"Other Justin","slug":"other-justin","logo":"6.svg","owners":"Justin Shapiro","w":4,"pf":1312.8,"proj":97.45,"actual":0,"sd":21.18},{"id":2,"name":"Justin's Finest Team","short":"Justin's Finest","slug":"justin-s-finest","logo":"19.svg","owners":"Justin Greenberg","w":8,"pf":1598.94,"proj":107.87,"actual":7.5,"sd":21.12},{"id":3,"name":"Hoch Tuah","short":"Hoch Tuah","slug":"hoch-tuah","logo":"20.svg","owners":"Daniel Hochberg","w":7,"pf":1591.06,"proj":114.04,"actual":9.7,"sd":22.07},{"id":4,"name":"Amit's Awesome Team","short":"Amit","slug":"amit","logo":"12.svg","owners":"Amit Kadan","w":7,"pf":1528.32,"proj":119.99,"actual":0,"sd":23.95},{"id":5,"name":"Andrew's Angry Team","short":"Andrew","slug":"andrew","logo":"1.svg","owners":"Andrew Srebnick","w":10,"pf":1659.8,"proj":134.31,"actual":0,"sd":23.07},{"id":6,"name":"Krum","short":"Krum","slug":"krum","logo":"14.svg","owners":"Aiden K","w":6,"pf":1565.54,"proj":117.72,"actual":0,"sd":24.4},{"id":7,"name":"Cornell #1","short":"Cornell #1","slug":"cornell-1","logo":"11.svg","owners":"Alex Schwartz & Jacob Stanietzky","w":7,"pf":1612.7,"proj":101.8,"actual":0,"sd":22.13},{"id":8,"name":"Come Get Stifeled In Hell","short":"Stifeled","slug":"stifeled","logo":"16.svg","owners":"Luke Heller & Noah Stifelman","w":3,"pf":1317.7,"proj":115.89,"actual":15.3,"sd":27.25},{"id":9,"name":"Dave","short":"Dave","slug":"dave","logo":"4.svg","owners":"Jack Murawczyk","w":5,"pf":1429.26,"proj":102.78,"actual":6,"sd":26.87},{"id":10,"name":"Daniel's Dangerous Team","short":"Daniel","slug":"daniel","logo":"8.svg","owners":"Daniel Keswin","w":7,"pf":1450.56,"proj":97.13,"actual":4.54,"sd":22.45},{"id":11,"name":"ZD","short":"ZD","slug":"zd","logo":"2.svg","owners":"Zachary Feig & David Goldstein","w":7,"pf":1429.1,"proj":122.42,"actual":0,"sd":22.11},{"id":12,"name":"Seth's Smart Team","short":"Seth","slug":"seth","logo":"18.svg","owners":"Seth Abeles","w":7,"pf":1503.22,"proj":125.45,"actual":0,"sd":22.24}],"games":[[6,10],[11,12],[9,7],[3,8],[5,1],[2,4]]};
+const D = {"leagueId":654319456,"week":14,"playoffTeams":6,"byes":2,"updated":"Mon Dec 14, 7:08 PM (from ESPN app)","teams":[{"id":1,"name":"The Other Justin","short":"Other Justin","slug":"other-justin","logo":"6.svg","owners":"Justin Shapiro","w":4,"pf":1312.8,"proj":83.39,"actual":68.0,"sd":9.1},{"id":2,"name":"Justin's Finest Team","short":"Justin's Finest","slug":"justin-s-finest","logo":"19.svg","owners":"Justin Greenberg","w":8,"pf":1598.94,"proj":110.48,"actual":110.48,"sd":0.0},{"id":3,"name":"Hoch Tuah","short":"Hoch Tuah","slug":"hoch-tuah","logo":"20.svg","owners":"Daniel Hochberg","w":7,"pf":1591.06,"proj":112.36,"actual":112.36,"sd":0.0},{"id":4,"name":"Amit's Awesome Team","short":"Amit","slug":"amit","logo":"12.svg","owners":"Amit Kadan","w":7,"pf":1528.32,"proj":164.78,"actual":152.24,"sd":6.61},{"id":5,"name":"Andrew's Angry Team","short":"Andrew","slug":"andrew","logo":"1.svg","owners":"Andrew Srebnick","w":10,"pf":1659.8,"proj":119.12,"actual":119.12,"sd":0.0},{"id":6,"name":"Krum","short":"Krum","slug":"krum","logo":"14.svg","owners":"Aiden K","w":6,"pf":1565.54,"proj":94.91,"actual":88.88,"sd":6.15},{"id":7,"name":"Cornell #1","short":"Cornell #1","slug":"cornell-1","logo":"11.svg","owners":"Alex Schwartz & Jacob Stanietzky","w":7,"pf":1612.7,"proj":140.25,"actual":129.84,"sd":6.03},{"id":8,"name":"Come Get Stifeled In Hell","short":"Stifeled","slug":"stifeled","logo":"16.svg","owners":"Luke Heller & Noah Stifelman","w":3,"pf":1317.7,"proj":137.01,"actual":130.2,"sd":6.52},{"id":9,"name":"Dave","short":"Dave","slug":"dave","logo":"4.svg","owners":"Jack Murawczyk","w":5,"pf":1429.26,"proj":74.38,"actual":74.38,"sd":0.0},{"id":10,"name":"Daniel's Dangerous Team","short":"Daniel","slug":"daniel","logo":"8.svg","owners":"Daniel Keswin","w":7,"pf":1450.56,"proj":82.94,"actual":82.94,"sd":0.0},{"id":11,"name":"ZD","short":"ZD","slug":"zd","logo":"2.svg","owners":"Zachary Feig & David Goldstein","w":7,"pf":1429.1,"proj":114.98,"actual":114.98,"sd":0.0},{"id":12,"name":"Seth's Smart Team","short":"Seth","slug":"seth","logo":"18.svg","owners":"Seth Abeles","w":7,"pf":1503.22,"proj":133.43,"actual":124.7,"sd":5.69}],"games":[[6,10],[11,12],[9,7],[3,8],[5,1],[2,4]],"decided":{"1":12,"2":7,"3":8,"4":5,"5":4},"note":"Sunday is final. One game left: Steelers at Jaguars, Monday night (Tue 3:15 AM Israel time). <b>Locked:</b> Andrew #1 seed, Cornell #1 the #2 seed with a bye, Justin's Finest, Amit and Seth are in, Seth is the #5 seed. <b>Still open:</b> Justin's Finest is the #3 seed unless Jakobi Meyers scores 28.9+ for Amit, which flips them to #4. Hoch Tuah gets the #6 seed unless the Steelers D/ST scores -6 or worse; then Daniel passes Krum, finishes 8-6 and takes #6 instead.","forceOut":[11]};
 const N = D.playoffTeams, BYES = D.byes, SIMS = 60000;
 const T = {}; D.teams.forEach(t => T[t.id] = t);
+const DEC = D.decided || {};
 const ids = D.teams.map(t => t.id);
 const ix = {}; ids.forEach((id, k) => ix[id] = k);
 const LOGO = f => "https://g.espncdn.com/lm-static/ffl/images/default_logos/" + f;
@@ -134,7 +135,7 @@ const weekPts = new Float32Array(SIMS * 12);
     for (const t of D.teams) sc[ix[t.id]] = t.proj + t.sd * gauss();
     for (const t of D.teams) w[ix[t.id]] = t.w;
     let c = 0;
-    D.games.forEach(([h, a], k) => { if (sc[ix[h]] > sc[ix[a]]) { w[ix[h]]++; c |= 1 << k; } else w[ix[a]]++; });
+    D.games.forEach(([h, a], k) => { const hw = (k in DEC) ? DEC[k] === h : sc[ix[h]] > sc[ix[a]]; if (hw) { w[ix[h]]++; c |= 1 << k; } else w[ix[a]]++; });
     combo[s] = c;
     for (let k = 0; k < 12; k++) { key[k] = k; weekPts[s * 12 + k] = sc[k]; }
     key.sort((x, y) => (w[y] - w[x]) || ((D.teams[y].pf + sc[y]) - (D.teams[x].pf + sc[x])));
@@ -171,7 +172,8 @@ function status(id, c) {
   if (tied.length + 1 <= spots) return { s: "in" };
   return { s: "pts", need: tied.length + 1 - spots, tied: tied.sort((a, b) => T[b].pf - T[a].pf) };
 }
-const EXACT = {}; ids.forEach(id => { let all_in = true, all_out = true; for (let c = 0; c < 64; c++) { const st = status(id, c); if (st.s !== "in") all_in = false; if (st.s !== "out") all_out = false; } EXACT[id] = all_in ? "in" : all_out ? "out" : null; });
+const possible = c => Object.entries(DEC).every(([k, w]) => ((c >> k & 1) ? D.games[k][0] : D.games[k][1]) === w);
+const EXACT = {}; ids.forEach(id => { let all_in = true, all_out = true; for (let c = 0; c < 64; c++) { if (!possible(c)) continue; const st = status(id, c); if (st.s !== "in") all_in = false; if (st.s !== "out") all_out = false; } EXACT[id] = all_in ? "in" : all_out ? "out" : null; if ((D.forceOut || []).includes(id)) EXACT[id] = "out"; });
 const minW = id => T[id].w, maxW = id => T[id].w + 1;
 const topSeedLocked = id => ids.every(j => j === id || maxW(j) < minW(id));
 const pctX = (p, id) => EXACT[id] === "in" ? "100%" : EXACT[id] === "out" ? "0%" : p >= 1 ? ">99.9%" : p <= 0 ? "<0.1%" : pct(p);
@@ -204,13 +206,13 @@ function scenarios(id, iWin) {
   const covers = (x, y) => x.every((v, p) => v === null || v === y[p]);
   terms = terms.filter(t => !terms.some(o => o !== t && sameStatus(o.st, t.st) && o.key.join() !== t.key.join() && covers(o.key, t.key)));
   return terms.map(t => {
-    const conds = []; t.key.forEach((b, j) => { if (b !== null) { const g = D.games[others[j]]; conds.push(b ? [g[0], g[1]] : [g[1], g[0]]); } });
+    const conds = []; t.key.forEach((b, j) => { if (b !== null && !(others[j] in DEC)) { const g = D.games[others[j]]; conds.push(b ? [g[0], g[1]] : [g[1], g[0]]); } });
     const own2 = ownBit << own;
     const filt = c => (c >> own & 1) === ownBit && t.key.every((b, j) => b === null || (c >> others[j] & 1) === b);
     const o = oddsWhere(filt)[id];
     let pScn = 0; for (let s = 0; s < SIMS; s++) if (filt(combo[s])) pScn++;
     return { conds, st: t.st, pIn: o.inP, freq: pScn / SIMS };
-  }).sort((a, b) => b.freq - a.freq);
+  }).filter(s => s.freq > 0).sort((a, b) => b.freq - a.freq);
 }
 
 // ---- render helpers ----
@@ -218,7 +220,8 @@ const nm = id => T[id].short;
 const chips = arr => arr.map(([w, l]) => `<span class="chip">${nm(w)} beats ${nm(l)}</span>`).join("");
 const beats = conds => andList(conds.map(([w, l]) => `${nm(w)} beats ${nm(l)}`));
 const andList = a => a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
-function gapText(id, j) { const g = T[id].pf - T[j].pf; return g >= 0 ? `${nm(j)} (you lead by ${fmt(g)})` : `${nm(j)} (you trail by ${fmt(-g)})`; }
+const live = D.teams.some(t => t.actual);
+function gapText(id, j) { const g = (T[id].pf + (T[id].actual || 0)) - (T[j].pf + (T[j].actual || 0)); const s = live ? " counting this week so far" : ""; return g >= 0 ? `${nm(j)} (you lead by ${fmt(g)}${s})` : `${nm(j)} (you trail by ${fmt(-g)}${s})`; }
 function stTag(sc) {
   if (sc.st.s === "in") return `<span class="tag t-in">IN</span>`;
   if (sc.st.s === "out") return `<span class="tag t-out">OUT</span>`;
@@ -266,23 +269,25 @@ function detailHTML(id) {
   const bars = [1, 2, 3, 4, 5, 6].map(s => `<div class="${s <= BYES ? "byeS" : ""}">${o.seeds[s] >= 0.005 ? pct(o.seeds[s]) : ""}<span class="b" style="height:${o.seeds[s] / mx * 70}px"></span></div>`).join("") +
     `<div class="outS">${1 - o.inP >= 0.005 ? pct(1 - o.inP) : ""}<span class="b" style="height:${(1 - o.inP) / mx * 70}px"></span></div>`;
   return cache[id] = `
-    <div class="mu"><div><b>${t.short}</b> ${fmt(t.proj)}<div class="vs">${t.actual ? fmt(t.actual) + " scored so far" : "ESPN projection"}</div></div><div class="vs">vs</div><div style="text-align:right"><b>${op.short}</b> ${fmt(op.proj)}<div class="vs">${op.actual ? fmt(op.actual) + " so far · " : ""}Win chance ${pct(pWin)}</div></div></div>
+    <div class="mu"><div><b>${t.short}</b> ${fmt(t.proj)}<div class="vs">${t.actual ? fmt(t.actual) + " scored so far" : "ESPN projection"}</div></div><div class="vs">vs</div><div style="text-align:right"><b>${op.short}</b> ${fmt(op.proj)}<div class="vs">${op.actual ? fmt(op.actual) + " so far · " : ""}${gameOf[id] in DEC ? "decided" : "Win chance " + pct(pWin)}</div></div></div>
     <div class="meta" style="font-weight:700">Chance of each seed</div>
     <div class="seeds">${bars}</div>
     <div class="seedlbl"><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div><div>6</div><div>Out</div></div>
-    <div class="ifbox"><h4><span>If ${t.short} beats ${op.short}</span><span>${pctW(ifW.inP, sW)} in</span></h4><p>${summaryLine(id, sW)}</p>
-      <details><summary>Every scenario (${sW.length})</summary>${sW.map(s => scnHTML(id, s)).join("")}</details></div>
-    <div class="ifbox"><h4><span>If ${t.short} loses to ${op.short}</span><span>${pctW(ifL.inP, sL)} in</span></h4><p>${summaryLine(id, sL)}</p>
-      <details><summary>Every scenario (${sL.length})</summary>${sL.map(s => scnHTML(id, s)).join("")}</details></div>`;
+    ${pWin === 0 ? "" : `<div class="ifbox"><h4><span>${pWin === 1 ? (gameOf[id] in DEC ? `Final: ${t.short} beat ${op.short}` : `${t.short} beats ${op.short}`) : `If ${t.short} beats ${op.short}`}</span><span>${pctW(ifW.inP, sW)} in</span></h4><p>${summaryLine(id, sW)}</p>
+      <details><summary>Every scenario (${sW.length})</summary>${sW.map(s => scnHTML(id, s)).join("")}</details></div>`}
+    ${pWin === 1 ? "" : `<div class="ifbox"><h4><span>${pWin === 0 ? (gameOf[id] in DEC ? `Final: ${t.short} lost to ${op.short}` : `${t.short} loses to ${op.short}`) : `If ${t.short} loses to ${op.short}`}</span><span>${pctW(ifL.inP, sL)} in</span></h4><p>${summaryLine(id, sL)}</p>
+      <details><summary>Every scenario (${sL.length})</summary>${sL.map(s => scnHTML(id, s)).join("")}</details></div>`}`;
 }
 function pctW(p, scs) { if (scs.every(s => s.st.s === "in")) return "100%"; if (scs.every(s => s.st.s === "out")) return "0%"; return p >= 1 ? ">99.9%" : p <= 0 ? "<0.1%" : pct(p); }
 function badge(id) {
   const o = BASE[id];
   if (topSeedLocked(id)) return `<span class="tag t-bye">#1 SEED CLINCHED</span>`;
+  if (EXACT[id] === "in" && o.bye === 1) return `<span class="tag t-bye">BYE CLINCHED</span>`;
   if (EXACT[id] === "in") return `<span class="tag t-in">CLINCHED</span>`;
   if (EXACT[id] === "out") return `<span class="tag t-out">ELIMINATED</span>`;
   return "";
 }
+function recNow(id) { const k = gameOf[id]; const t = T[id]; if (!(k in DEC)) return `${t.w}-${13 - t.w}`; const w = t.w + (DEC[k] === id ? 1 : 0); return `${w}-${14 - w}`; }
 function renderList() {
   const el = document.getElementById("list");
   let html = "", lastSect = "";
@@ -292,7 +297,7 @@ function renderList() {
     if (sect !== lastSect) { html += `<div class="sect">${sect}</div>`; lastSect = sect; }
     html += `<div class="card" id="c${id}"><div class="row" data-id="${id}">
       <img class="logo" src="${LOGO(t.logo)}" alt="" loading="lazy">
-      <div class="tm"><div class="nm">${t.name}</div><div class="meta">${t.w}-${13 - t.w} · ${fmt(t.pf)} pts ${badge(id)}</div></div>
+      <div class="tm"><div class="nm">${t.name}</div><div class="meta">${recNow(id)} · ${fmt(t.pf + (t.actual || 0))} pts ${badge(id)}</div></div>
       <div class="pct"><div class="big">${pctX(o.inP, id)}</div><div class="small">bye ${topSeedLocked(id) ? "100%" : EXACT[id] === "out" ? "0%" : pct(o.bye)}</div><div class="bar"><i style="width:${o.inP * 100}%"></i></div></div>
       <div class="chev">›</div></div><div class="detail"></div></div>`;
   });
@@ -306,19 +311,19 @@ function renderList() {
 }
 
 // ---- what-if tab ----
-const picks = D.games.map(() => null);
+const picks = D.games.map((_, k) => DEC[k] ?? null);
 function renderGames() {
   document.getElementById("games").innerHTML = D.games.map(([h, a], k) => {
     const p = picks[k];
-    const btn = id => `<button class="pick ${p === id ? "on" : p !== null ? "off" : ""}" data-k="${k}" data-id="${id}"><div class="pn">${T[id].short}</div><div class="pp">${T[id].w}-${13 - T[id].w} · proj ${fmt(T[id].proj)}</div></button>`;
-    return `<div class="glabel"><span>Game ${k + 1}</span><span>${p === null ? "" : "picked"}</span></div><div class="g">${btn(h)}${btn(a)}</div>`;
+    const btn = id => `<button class="pick ${p === id ? "on" : p !== null ? "off" : ""}" data-k="${k}" data-id="${id}" ${k in DEC ? "disabled" : ""}><div class="pn">${T[id].short}</div><div class="pp">${T[id].w}-${13 - T[id].w} · proj ${fmt(T[id].proj)}</div></button>`;
+    return `<div class="glabel"><span>Game ${k + 1}</span><span>${k in DEC ? "final" : p === null ? "" : "picked"}</span></div><div class="g">${btn(h)}${btn(a)}</div>`;
   }).join("");
   document.querySelectorAll(".pick").forEach(b => b.addEventListener("click", () => {
     const k = +b.dataset.k, id = +b.dataset.id; picks[k] = picks[k] === id ? null : id; renderGames(); renderTable();
   }));
 }
 function renderTable() {
-  const filt = picks.every(p => p === null) ? null : c => picks.every((p, k) => p === null || ((c >> k & 1) ? D.games[k][0] : D.games[k][1]) === p);
+  const filt = picks.every((p, k) => p === null || k in DEC) ? null : c => picks.every((p, k) => p === null || ((c >> k & 1) ? D.games[k][0] : D.games[k][1]) === p);
   const r = oddsWhere(filt);
   const n = r[ids[0]].n;
   const w = {}; D.teams.forEach(t => w[t.id] = t.w);
@@ -335,8 +340,8 @@ function renderTable() {
   }).join("");
   document.getElementById("wlegend").innerHTML = `Ordered by playoff chances under your picks. Dashed red line = playoff cut. * = game not picked yet. Proj PF = current points plus average week 14 score in matching simulations (${n.toLocaleString()} of ${SIMS.toLocaleString()}).`;
 }
-document.getElementById("reset").onclick = () => { picks.fill(null); renderGames(); renderTable(); };
-document.getElementById("fav").onclick = () => { D.games.forEach(([h, a], k) => picks[k] = T[h].proj >= T[a].proj ? h : a); renderGames(); renderTable(); };
+document.getElementById("reset").onclick = () => { D.games.forEach((_, k) => picks[k] = DEC[k] ?? null); renderGames(); renderTable(); };
+document.getElementById("fav").onclick = () => { D.games.forEach(([h, a], k) => picks[k] = DEC[k] ?? (T[h].proj >= T[a].proj ? h : a)); renderGames(); renderTable(); };
 
 // ---- tabs & text ----
 document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
@@ -346,7 +351,7 @@ document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
   window.scrollTo(0, 0);
 });
 document.getElementById("sub").textContent = `Week ${D.week} · final regular-season week · updated ${D.updated}`;
-document.getElementById("rules").innerHTML = `Top ${N} make the playoffs and seeds 1-${BYES} get a first-round bye. Ties on record go to <b>total points for</b>, per league settings. Odds come from ${SIMS.toLocaleString()} simulations of week ${D.week} built on ESPN's projections${D.teams.some(t => t.actual) ? ", with points already scored locked in" : ""}. Tap a team for its paths.`;
+document.getElementById("rules").innerHTML = (D.note ? `<div class="card" style="padding:11px 12px;margin:0 -4px 10px;color:var(--ink);font-size:13.5px;line-height:1.45">${D.note}</div>` : "") + `Top ${N} make the playoffs and seeds 1-${BYES} get a first-round bye. Ties on record go to <b>total points for</b>, per league settings. Odds come from ${SIMS.toLocaleString()} simulations of week ${D.week} built on ESPN's projections${D.teams.some(t => t.actual) ? ", with points already scored locked in" : ""}. Tap a team for its paths.`;
 document.getElementById("foot").innerHTML = `Data pulled from ESPN league ${D.leagueId} on ${D.updated}. Each team's score is simulated around its ESPN projection with a spread based on how much its scores varied this season. Unofficial fan page, not affiliated with ESPN.`;
 renderList(); renderGames(); renderTable();
 if (location.hash) { const t = D.teams.find(x => "#" + x.slug === location.hash); if (t) { const r = document.querySelector(`#c${t.id} .row`); r && r.click(); document.getElementById("c" + t.id).scrollIntoView({ block: "start" }); } }
